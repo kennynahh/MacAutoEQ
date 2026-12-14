@@ -10,6 +10,8 @@
     <string>MenuBarEQ</string>
     <key>CFBundleExecutable</key>
     <string>MenuBarEQ</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
