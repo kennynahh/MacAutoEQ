@@ -54,6 +54,11 @@ switch. Or make a test preset with one big filter, e.g. a file containing
 Preset changes are applied live without restarting audio. A sample-rate change
 rebuilds the tap. Unplugging the device turns the EQ off and shows an error.
 
+## Releasing
+
+See [RELEASING.md](RELEASING.md). Short version: `./scripts/release.sh 1.0.0`,
+then upload `release/MenuBarEQ-1.0.0.zip` to a new GitHub release.
+
 ## What's in it
 
 | File | What it does |
